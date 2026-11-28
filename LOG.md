@@ -58,3 +58,11 @@ Before diving into these, there is a practical element that I have been thinking
 - At the touch is simple, interpretable, but very local as it ignores the distribution of the liquidity deeper in the book. 
 - The other three capture more liquidity deeper in the book but they present additional modelling choices of n. 
 - From a practical, simplicity, interpretable point of view, I am leaning toward choosing at the touch. 
+
+29/11/2026 
+
+I've realised that I need to update 2 sections in my notebook. Both sections need to be changed due to one observation: we observe the holding times and sequences of states. 
+
+1. Section 3.3.2 currently defines transition probabilities over a fixed interval h. Although mathematically valid, it is irrelevant since we observe the full jump path. Hence, this will be replaced with the holding time distribution and jump probabilities. 
+
+2. Section 3.4.1 defines the log-likelihood ratio using the conditional densities defined in 3.3.2. This needs to be updated alongside 3.3.2. i.e. the log-likelihood ratio should use the conditional density of the pair (R_n, X_n) where R_n is the holding time of the current state and X_n is the next state.
